@@ -34,3 +34,19 @@ print(df['region'].unique())
 print(df['region'].value_counts())
 
 # --- Exercise 6 ---
+
+df_subset = df[['region', 'product', 'revenue']]
+
+print(df_subset.shape)
+
+# --- Exercise 7 ---
+
+df.to_csv('data/explored.csv', index=False)
+
+# --- Exercise 8 ---
+
+""" # 1. Boolean filters are row filters that maintain your data in ordinance"""
+""" # 2. The difference is one brings out just values while the other makes a table of values.
+Distinction matters when you want to do further analysis on the data. """
+""" # 3. The most compelling reason I would give is that it will allow you to automate your data
+and do the work much quicker than by Excel."""
